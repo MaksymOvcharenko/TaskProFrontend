@@ -1,7 +1,7 @@
-import axios from 'axios';
+import axios from "axios";
 
 export const taskProApi = axios.create({
-  baseURL: 'https://task-manager-backend-y4a1.onrender.com',
+  baseURL: "https://server-task-pro.onrender.com",
 });
 
 export const setAuthHeader = (token) => {
@@ -9,5 +9,5 @@ export const setAuthHeader = (token) => {
 };
 
 export const clearAuthHeader = () => {
-  taskProApi.defaults.headers.common.Authorization = '';
+  taskProApi.defaults.headers.common.Authorization = "";
 };
