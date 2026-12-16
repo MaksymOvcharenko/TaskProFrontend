@@ -25,7 +25,7 @@ const WelcomePage = () => {
           </div>
           <h1 className={s.title}>
             Supercharge your productivity and take control of your tasks with
-            Task Pro - Dont wait, start achieving your goals now!
+            Task Pro - Don't wait, start achieving your goals now!
           </h1>
         </div>
         <div className={s.nav}>
@@ -35,8 +35,7 @@ const WelcomePage = () => {
               activeButton === "register" ? s.active : ""
             }`}
             onMouseEnter={() => setActiveButton("register")}
-            onFocus={() => setActiveButton("register")}
-          >
+            onFocus={() => setActiveButton("register")}>
             Registration
           </NavLink>
           <NavLink
@@ -45,8 +44,7 @@ const WelcomePage = () => {
               activeButton === "login" ? s.active : ""
             }`}
             onMouseEnter={() => setActiveButton("login")}
-            onFocus={() => setActiveButton("login")}
-          >
+            onFocus={() => setActiveButton("login")}>
             Log in
           </NavLink>
         </div>
